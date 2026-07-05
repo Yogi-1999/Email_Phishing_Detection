@@ -1,0 +1,9 @@
+streamlit
+scikit-learn
+scipy
+numpy
+pandas
+nltk
+beautifulsoup4
+contractions
+joblib

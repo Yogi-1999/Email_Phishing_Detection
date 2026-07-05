@@ -1,0 +1,10 @@
+{
+    "Dataset Size": 164552,
+    "Training Samples": 131641,
+    "Testing Samples": 32911,
+    "TFIDF Features": 15000,
+    "Selected Features": 3000,
+    "Engineered Features": 40,
+    "Best Model": "Linear SVM",
+    "Best Accuracy": 0.9960195679256175
+}
